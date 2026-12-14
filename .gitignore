@@ -1,0 +1,10 @@
+__pycache__/
+*.egg-info/
+.pytest_cache/
+.pixi/
+.vscode
+
+# Download and job scripts: These often contain account numbers and authentication
+# keys which (a) are often machine-dependent, and (b) should be kept secret and off Github.
+*.pbs
+!template.pbs
